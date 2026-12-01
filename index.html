@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Normas ISO 25000 e ISO 33000</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/estilo.css">
+  
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar__grid">
+      <a href="#inicio" class="logo"><img src="images/Logo.png" alt="Logo"></a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Abrir menú"><span></span><span></span><span></span></label>
+      <nav class="nav">
+        <a href="#iso25000">ISO 25000</a>
+        <a href="#iso33000">ISO 33000</a>
+        <a href="#importancia">Importancia</a>
+        <a href="#comparacion">Comparación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1>ISO<span class="thin"> 25000 | 33000</span></h1>
+        <h2>NORMAS PARA LA CALIDAD<br>DEL SOFTWARE Y SUS PROCESOS</h2>
+        <hr class="line">
+        <p>La ISO/IEC 25000 permite evaluar la calidad de un producto de software y la ISO/IEC 33000 permite evaluar la capacidad de los procesos con los que se construye.</p>
+        <a href="#iso25000" class="btn btn--outline">Empezar</a>
+      </div>
+      <div class="hero__card">
+        <h3>Conoce las <span class="orange">dos</span> normas</h3>
+        <div class="hero__card-body">
+          <p><strong>ISO/IEC 25000 (SQuaRE)</strong><br>Calidad del producto de software.</p>
+          <p><strong>ISO/IEC 33000</strong><br>Evaluación de la capacidad de los procesos.</p>
+        </div>
+        <a href="#comparacion" class="hero__card-btn">Ver comparación</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="social">
+    <div class="container social__grid">
+      <div class="social__text">
+        <h4>Comparte</h4>
+        <p>Material de estudio sobre calidad de software.<br>Ingeniería de software · ADSO.</p>
+      </div>
+      <ul class="social__icons">
+        <li><a href="#"><img src="images/face.png" alt="Facebook"></a></li>
+        <li><a href="#"><img src="images/tw.png" alt="Twitter"></a></li>
+        <li><a href="#"><img src="images/g+.png" alt="Google+"></a></li>
+        <li><a href="#"><img src="images/pi.png" alt="Pinterest"></a></li>
+        <li><a href="#"><img src="images/insta.png" alt="Instagram"></a></li>
+        <li><a href="#"><img src="images/su.png" alt="StumbleUpon"></a></li>
+        <li><a href="#"><img src="images/rss.png" alt="RSS"></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--gray" id="iso25000">
+    <div class="container tabs">
+      <input type="radio" name="tab" id="t1" class="tabs__radio" checked>
+      <input type="radio" name="tab" id="t2" class="tabs__radio">
+      <input type="radio" name="tab" id="t3" class="tabs__radio">
+
+      <div class="tabs__labels">
+        <label for="t1">Producto</label>
+        <label for="t2">En uso</label>
+        <label for="t3">Datos</label>
+      </div>
+
+      <div class="tabs__panels">
+        <article class="panel panel1">
+          <h3>ISO/IEC 25000 (SQuaRE): calidad del producto</h3>
+          <p>SQuaRE significa <em>Systems and software Quality Requirements and Evaluation</em>. Es una familia de normas que organiza la especificación de requisitos de calidad, su medición y su evaluación. La ISO/IEC 25010 define 8 características del producto:</p>
+          <p class="chips"><span>Adecuación funcional</span><span>Eficiencia de desempeño</span><span>Compatibilidad</span><span>Usabilidad</span><span>Fiabilidad</span><span>Seguridad</span><span>Mantenibilidad</span><span>Portabilidad</span></p>
+          <a href="#comparacion" class="btn btn--orange">Comparar</a>
+        </article>
+        <article class="panel panel2">
+          <h3>Modelo de calidad en uso</h3>
+          <p>También dentro de la ISO/IEC 25010, mide el resultado de usar el software en un contexto real. Cubre cinco características:</p>
+          <p class="chips"><span>Efectividad</span><span>Eficiencia</span><span>Satisfacción</span><span>Libertad de riesgo</span><span>Cobertura de contexto</span></p>
+          <a href="#comparacion" class="btn btn--orange">Comparar</a>
+        </article>
+        <article class="panel panel3">
+          <h3>Calidad de los datos (ISO/IEC 25012)</h3>
+          <p>Define un modelo con 15 características de calidad de los datos, por ejemplo exactitud, completitud, consistencia, credibilidad, actualidad, accesibilidad, confidencialidad y trazabilidad.</p>
+          <p>La familia 25000 se completa con divisiones de gestión (2500n), modelos (2501n), medición (2502n), requisitos (2503n) y evaluación (2504n).</p>
+          <a href="#comparacion" class="btn btn--orange">Comparar</a>
+        </article>
+      </div>
+
+      <div class="tabs__img"><img src="images/image_right_u255.png" alt="Ilustración de ciudad"></div>
+    </div>
+  </section>
+
+  <section class="section" id="iso33000">
+    <div class="container split">
+      <div class="split__img"><img src="images/image2.png" alt="Vista de ciudad"></div>
+      <div class="split__text">
+        <h3>ISO/IEC 33000: evaluación de procesos</h3>
+        <hr class="line">
+        <p>Es la familia de normas para la evaluación de procesos. Reemplazó a la ISO/IEC 15504 (SPICE) y sirve para medir qué tan bien se ejecutan los procesos de una organización.</p>
+        <ul class="iconlist">
+          <li>
+            <img src="images/icon1.png" alt="">
+            <div><strong>ISO/IEC 33001 y 33002</strong><p>Conceptos, terminología y requisitos para realizar una evaluación de procesos.</p></div>
+          </li>
+          <li>
+            <img src="images/icon1.png" alt="">
+            <div><strong>ISO/IEC 33003 y 33004</strong><p>Requisitos para los marcos de medición y para los modelos de referencia y evaluación de procesos.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--gray">
+    <div class="container split split--reverse">
+      <div class="split__text">
+        <h3>Niveles de capacidad (ISO/IEC 33020)</h3>
+        <hr class="line">
+        <p>El marco de medición clasifica cada proceso en seis niveles de capacidad:</p>
+        <ol class="levels">
+          <li><b>0</b> Incompleto</li>
+          <li><b>1</b> Realizado</li>
+          <li><b>2</b> Gestionado</li>
+          <li><b>3</b> Establecido</li>
+          <li><b>4</b> Predecible</li>
+          <li><b>5</b> En optimización</li>
+        </ol>
+        <p>Cada atributo se califica como: no logrado, parcialmente logrado, ampliamente logrado o totalmente logrado.</p>
+      </div>
+      <div class="split__img"><img src="images/image3.png" alt="Vista aérea de ciudad"></div>
+    </div>
+  </section>
+
+  <section class="section center" id="importancia">
+    <div class="container">
+      <h2 class="title">¿POR QUÉ SON IMPORTANTES?</h2>
+      <hr class="line line--center">
+      <p class="subtitle">Calidad que se puede medir, procesos que se pueden mejorar.</p>
+      <div class="features">
+        <div class="feature">
+          <img src="images/icon2.png" alt="">
+          <h4>Calidad medible</h4>
+          <p>Permiten definir métricas claras para saber si el software cumple lo que se prometió.</p>
+        </div>
+        <div class="feature">
+          <img src="images/icon3.png" alt="">
+          <h4>Procesos confiables</h4>
+          <p>Evalúan qué tan maduros son los procesos de desarrollo y dónde hay que reforzarlos.</p>
+        </div>
+        <div class="feature">
+          <img src="images/icon4.png" alt="">
+          <h4>Mejora continua</h4>
+          <p>Los resultados de la evaluación guían un plan de mejora para subir de nivel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--gray center" id="comparacion">
+    <div class="container">
+      <h2 class="title">COMPARANDO LAS NORMAS</h2>
+      <hr class="line line--center">
+      <p class="subtitle">Una evalúa el producto y la otra el proceso: se complementan.</p>
+      <div class="pricing">
+        <div class="plan">
+          <div class="plan__head"><h4>Calidad del producto</h4><div class="plan__big">25000</div><em>Familia SQuaRE</em></div>
+          <ul>
+            <li>Evalúa el producto de software</li>
+            <li>8 características de calidad</li>
+            <li>5 de calidad en uso</li>
+            <li>15 de calidad de datos</li>
+            <li>Medición y requisitos</li>
+            <li>Evaluación del producto</li>
+          </ul>
+        </div>
+        <div class="plan plan--featured">
+          <div class="plan__head"><h4>Usadas juntas</h4><div class="plan__big">25+33</div><em>Producto y proceso</em></div>
+          <div class="plan__badge">LO IDEAL</div>
+          <ul>
+            <li>Procesos maduros</li>
+            <li>Productos con calidad medida</li>
+            <li>Menos defectos y retrabajo</li>
+            <li>Mayor satisfacción del cliente</li>
+            <li>Evidencia para auditorías</li>
+            <li>Mejora continua</li>
+          </ul>
+        </div>
+        <div class="plan">
+          <div class="plan__head"><h4>Calidad del proceso</h4><div class="plan__big">33000</div><em>Evaluación de procesos</em></div>
+          <ul>
+            <li>Evalúa los procesos</li>
+            <li>Reemplaza a ISO/IEC 15504</li>
+            <li>6 niveles de capacidad (0 a 5)</li>
+            <li>Modelos de referencia</li>
+            <li>Marco de medición</li>
+            <li>Plan de mejora</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section center">
+    <div class="container">
+      <h2 class="title">CÓMO LAS USA CADA ROL</h2>
+      <hr class="line line--center">
+      <p class="subtitle">Las normas ayudan a todo el equipo del proyecto.</p>
+      <div class="roles">
+        <figure class="role">
+          <blockquote>Usa el modelo de la ISO 25010 para definir los criterios de prueba y revisar la calidad del producto.</blockquote>
+          <figcaption><img src="images/01.jpg" alt=""><div><strong>Analista de calidad</strong><span>QA</span></div></figcaption>
+        </figure>
+        <figure class="role">
+          <blockquote>Se apoya en la ISO 33000 para evaluar los procesos del equipo y planear sus mejoras.</blockquote>
+          <figcaption><img src="images/02.jpg" alt=""><div><strong>Líder de proyecto</strong><span>Gestión</span></div></figcaption>
+        </figure>
+        <figure class="role">
+          <blockquote>Toma las características de calidad como guía para diseñar un código seguro y mantenible.</blockquote>
+          <figcaption><img src="images/03.jpg" alt=""><div><strong>Desarrollador</strong><span>Equipo técnico</span></div></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="banner">
+    <div class="container center">
+      <h2>CALIDAD EN EL PRODUCTO Y EN EL PROCESO</h2>
+      <hr class="line line--center">
+      <p>Aplicar ISO 25000 e ISO 33000 ayuda a entregar mejor software, de forma más predecible.</p>
+      <a href="#iso25000" class="btn btn--outline">Volver a las normas</a>
+    </div>
+  </section>
+
+  <section class="section center" id="contacto">
+    <div class="container">
+      <h2 class="title">CONTÁCTANOS</h2>
+      <hr class="line line--center">
+      <p class="subtitle">¿Dudas sobre las normas? Escríbenos.</p>
+      <form class="form" id="form">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <textarea name="mensaje" placeholder="Mensaje" rows="5" required></textarea>
+        <input type="email" name="correo" placeholder="Correo" required>
+        <input type="text" name="asunto" placeholder="Asunto">
+        <button type="submit" class="btn btn--orange form__btn">Enviar mensaje</button>
+        <p class="form__ok" id="ok" hidden>¡Gracias! Tu mensaje fue registrado.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <img src="images/wSocials.png" alt="Redes sociales">
+    <p>© 2026 Normas ISO 25000 e ISO 33000</p>
+  </footer>
+
+  <script>
+    document.getElementById('form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('ok').hidden = false;
+      this.reset();
+    });
+    document.querySelectorAll('.nav a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        document.getElementById('menu-toggle').checked = false;
+      });
+    });
+  </script>
+</body>
+</html>
